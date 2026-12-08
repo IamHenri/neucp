@@ -1,6 +1,6 @@
 ---
 layout: actus
-title: "NEU CP et NEU MTN : les chiffres de novembre 2026"
+title: "NEU CP et NEU MTN : les chiffres d'octobre 2026"
 ---
 
 <p>La Banque de France a publié les données d'octobre 2026. L'encours des NEU CP et NEU MTN s'établit à 336,9 Md€. Il recule de 1,3 % en un mois et de 2,6 % en un an. Il atteint son niveau le plus bas depuis décembre 2025.</p>
